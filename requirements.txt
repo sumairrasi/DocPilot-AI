@@ -1,0 +1,14 @@
+fastapi
+SQLAlchemy
+pymongo
+psycopg2-binary
+langchain-openai
+langchain
+pydantic
+uvicorn
+pdf2image
+pillow
+alembic
+celery
+python-multipart
+python-dotenv
